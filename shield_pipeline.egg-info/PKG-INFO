@@ -9,7 +9,7 @@ Classifier: Development Status :: 4 - Beta
 Classifier: Intended Audience :: Legal Industry
 Classifier: License :: OSI Approved :: Apache Software License
 Classifier: Programming Language :: Python :: 3
-Classifier: Topic :: Office/Business :: Financial :: Legal
+Classifier: Topic :: Office/Business :: Financial
 Requires-Python: >=3.8
 Description-Content-Type: text/markdown
 
