@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shield-pipeline"
+version = "0.1.0"
+description = "合同风险扫描器: 法律合规护盾产线规则版参考实现 (8类正则规则引擎+风险分级+签署结论)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "Apache-2.0" }
+authors = [{ name = "tanbopiao" }]
+keywords = ["contract", "risk-scan", "legal", "compliance", "rule-engine"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Legal Industry",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business :: Financial :: Legal",
+]
+
+[project.scripts]
+shield-pipeline = "shield_pipeline:main_cli"
+
+[tool.setuptools]
+py-modules = ["shield_pipeline"]

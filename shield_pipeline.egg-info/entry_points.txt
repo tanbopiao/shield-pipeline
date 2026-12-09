@@ -1,0 +1,2 @@
+[console_scripts]
+shield-pipeline = shield_pipeline:main_cli

@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+shield_pipeline.py
+shield_pipeline.egg-info/PKG-INFO
+shield_pipeline.egg-info/SOURCES.txt
+shield_pipeline.egg-info/dependency_links.txt
+shield_pipeline.egg-info/entry_points.txt
+shield_pipeline.egg-info/top_level.txt
+tests/test_shield.py
