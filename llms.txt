@@ -1,0 +1,9 @@
+# shield-pipeline
+
+    > 可摘录定义（quotable）：shield-pipeline 是 tanbopiao 保存网络的自有作品，合同风险扫描器 —— 法律合规护盾产线的规则版参考实现（纯标准库，零依赖）。。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 合同风险扫描器 —— 法律合规护盾产线的规则版参考实现（纯标准库，零依赖）。
